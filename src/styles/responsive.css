@@ -1,0 +1,4 @@
+@media(max-width:900px){.rail{grid-template-columns:1fr 1fr}.quotes,.contact{grid-template-columns:1fr}.quotes figure:first-child{grid-row:auto}
+  .hero{grid-template:auto auto 1fr/1fr;text-align:center}.hero-copy{padding-top:3rem}.hero-art .garment{height:44svh}}
+@media(max-width:520px){.rail,.modal{grid-template-columns:1fr}.card{padding:0 12%}.modal-art{max-width:150px;margin:auto}nav{justify-content:center}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

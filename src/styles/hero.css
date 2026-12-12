@@ -1,0 +1,15 @@
+.hero{position:relative;overflow:hidden;min-height:max(640px,100svh);display:grid;grid-template:auto 1fr/1.15fr .85fr;padding:0 6vw;color:var(--blush);
+  background:radial-gradient(ellipse at 75% 45%,#8a3a58,#4a1b38 45%,#280e20) center/cover}
+.silk{position:absolute;inset:0;width:100%;height:100%;opacity:.07}
+nav{position:relative;grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;padding:1.6rem 0;border-bottom:1px solid #b9976655}
+.mark{font-size:1.35rem}
+nav div{display:flex;gap:1.8rem}
+nav button{background:linear-gradient(var(--gold),var(--gold)) left bottom/0 1px no-repeat;transition:background-size .3s}
+nav button:hover{background-size:100% 1px}
+.hero-copy,.hero-art{position:relative;align-self:center;animation:rise 1.2s cubic-bezier(.2,.7,.2,1) both}
+.hero h1{font-size:clamp(4rem,11vw,10.5rem);line-height:.9;letter-spacing:-.02em}
+.hero-copy p{font:italic 400 clamp(1.3rem,2.2vw,1.9rem)/1.4 var(--serif);margin:2rem 0}
+.btn.light:hover{background:var(--blush);color:var(--plum)}
+.hero-art{animation-delay:.25s;justify-self:center;width:100%}
+.hero-art .garment{height:74svh;max-height:720px;width:100%;filter:drop-shadow(0 30px 40px #0007)}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}}

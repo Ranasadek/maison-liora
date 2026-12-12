@@ -1,0 +1,7 @@
+dialog{margin:auto;width:min(780px,92vw);max-height:90dvh;border:1px solid var(--gold);border-radius:4px;background:var(--bg);color:var(--ink);padding:2rem}
+dialog::backdrop{background:#1d0c17bb;backdrop-filter:blur(4px)}
+.modal{display:grid;grid-template-columns:1fr 1.2fr;gap:2rem;align-items:center}
+.sizes{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.5rem 0}
+.sizes button{width:2.8rem;height:2.8rem;border:1px solid var(--gold);border-radius:50%}
+.sizes button[aria-pressed=true]{background:var(--accent);color:var(--bg)}
+.close{display:block;margin-top:1rem;text-decoration:underline}

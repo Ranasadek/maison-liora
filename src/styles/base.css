@@ -1,0 +1,16 @@
+:root{--plum:#341329;--wine:#7a2e4a;--blush:#f1d9d9;--gold:#b99766;--bg:#fbf5f5;--ink:#341329;--accent:#7a2e4a;
+  --serif:'Bodoni Moda',Didot,serif;--sans:Jost,'Segoe UI',sans-serif;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1d0c17;--ink:#f6e6e6;--accent:#eab9bd;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#1d0c17;--ink:#f6e6e6;--accent:#eab9bd;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:300 1.05rem/1.7 var(--sans)}
+h1,h2,h3,blockquote,.mark{font-family:var(--serif);font-weight:400;line-height:1.1}
+h2{font-size:clamp(2.3rem,5vw,4rem)}
+h3{font-size:1.4rem}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.btn{display:inline-block;padding:.8rem 2rem;border:1px solid currentColor;border-radius:99px;text-decoration:none;font-weight:400;transition:background .35s,color .35s,transform .35s}
+.btn:hover{background:var(--accent);color:var(--bg);transform:translateY(-2px)}

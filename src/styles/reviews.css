@@ -1,0 +1,6 @@
+.reviews{background:var(--blush);color:var(--plum);--accent:#7a2e4a;--bg:#fbf5f5}
+.quotes{display:grid;grid-template-columns:1.6fr 1fr;gap:3rem 5vw;text-align:left}
+.quotes figure:first-child{grid-row:span 2;align-self:center}
+.quotes blockquote{font-size:1.5rem;line-height:1.4;margin:.6rem 0}
+.quotes figure:first-child blockquote{font-size:clamp(2rem,4vw,3.4rem);line-height:1.2}
+.stars{color:var(--wine);letter-spacing:.15em}.stars span{opacity:.25}

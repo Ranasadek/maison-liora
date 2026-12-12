@@ -1,0 +1,5 @@
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:3rem;text-align:left;background:var(--plum);color:var(--blush);--accent:#f1d9d9;--bg:#341329}
+address{font-style:normal;display:flex;flex-direction:column;gap:.6rem}
+.socials{display:flex;gap:1.5rem;margin-top:1rem}
+.socials a:hover,address>a:hover{color:var(--gold)}
+small{grid-column:1/-1;border-top:1px solid #b9976655;padding-top:1.5rem}
