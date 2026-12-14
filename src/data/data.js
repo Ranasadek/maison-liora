@@ -1,9 +1,9 @@
 // Edit your brand details, products and reviews here.
 export const BRAND = {
   name: 'Maison Liora',
-  whatsapp: '10000000000', // your number: country code + number, digits only
+   whatsapp: '201018413535', // your number: country code + number, digits only
   email: 'hello@maisonliora.example',
-  phone: '+1 000 000 0000',
+  phone: '+20 101 841 3535',
   address: 'Your studio address',
   hours: 'Saturday to Thursday, 11am to 8pm',
   socials: [
